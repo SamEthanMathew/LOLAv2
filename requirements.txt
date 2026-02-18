@@ -1,0 +1,6 @@
+# LOLAv2 - RealSense depth camera tools
+# Python 3.10 required for Intel RealSense L515 (pyrealsense2 2.54.2 drops L515 support in 2.55+)
+
+pyrealsense2==2.54.2.5684
+matplotlib>=3.7
+numpy>=1.24
